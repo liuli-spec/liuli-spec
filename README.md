@@ -1,43 +1,47 @@
-<h1 align="center">Hi there, I'm liuli-spec</h1>
+<h1 align="center">Hi, I'm liuli-spec</h1>
 
-<h3 align="center">Builder | Trading Systems x Risk Engines x Automation</h3>
+<h3 align="center">机器人开发工程师 | 湖南大学（985）研究生</h3>
+
+<p align="center">
+  Robotics Development Engineer | Graduate Student at Hunan University
+</p>
 
 <p align="center">
   <a href="https://github.com/liuli-spec">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-liuli--spec-181717?style=for-the-badge&logo=github">
   </a>
-  <a href="https://github.com/liuli-spec/combo-bot">
-    <img alt="combo-bot" src="https://img.shields.io/badge/Project-combo--bot-2f6fed?style=for-the-badge">
+  <a href="https://github.com/liuli-spec/scan-planner">
+    <img alt="scan-planner" src="https://img.shields.io/badge/Project-scan--planner-0A7F5A?style=for-the-badge&logo=ros&logoColor=white">
   </a>
 </p>
 
 <p align="center">
-  Building crypto futures infrastructure with Python, Rust, explicit risk controls, and a healthy suspicion of pretty backtests.
+  Building reliable autonomy for quadruped robots through 3D perception,
+  terrain-aware planning, SLAM integration, and motion control.
 </p>
 
 ---
 
 ### About Me
 
-- Working on `combo-bot`, a futures trading bot that fuses grid execution, trend regimes, and layered protections.
-- Reading Passivbot and Freqtrade deeply, then rebuilding the useful ideas with source-isolated accounting and testable semantics.
-- Current focus: backtest/live parity, hard stops, unstuck logic, per-source PnL, and strategy safety hooks.
-- I like systems where every order has a reason, every risk rule has a test, and every assumption can be falsified.
+- Robotics development engineer and graduate student at Hunan University, a Project 985 university.
+- Focused on quadruped robot autonomy, 3D path planning, SLAM, and ROS 2 systems.
+- Building an independent multi-terrain planner that supports obstacle avoidance, recovery, and cross-floor navigation.
+- Interested in algorithms that remain explainable, testable, and safe on real robots.
 
 ---
 
-### Languages & Tools
+### Robotics Stack
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,rust,git,github,githubactions,docker" alt="Languages and tools">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,python,ros,ubuntu,cmake,git,github,docker" alt="Robotics development tools">
 </p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-2021-B7410E?style=flat-square&logo=rust&logoColor=white">
-  <img alt="ccxt" src="https://img.shields.io/badge/ccxt-exchange%20connectivity-111827?style=flat-square">
-  <img alt="Optuna" src="https://img.shields.io/badge/Optuna-optimization-3b82f6?style=flat-square">
-  <img alt="PyO3" src="https://img.shields.io/badge/PyO3-python%20x%20rust-ef4444?style=flat-square">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-22.04-E95420?style=flat-square&logo=ubuntu&logoColor=white">
 </p>
 
 ---
@@ -45,22 +49,34 @@
 ### Featured Project
 
 <p align="center">
-  <a href="https://github.com/liuli-spec/combo-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=liuli-spec&repo=combo-bot&theme=transparent&hide_border=true" alt="combo-bot repository card">
+  <a href="https://github.com/liuli-spec/scan-planner">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=liuli-spec&repo=scan-planner&theme=transparent&hide_border=true" alt="scan-planner repository card">
   </a>
 </p>
 
-`combo-bot` explores one core question:
+[`scan-planner`](https://github.com/liuli-spec/scan-planner) is an independent
+3D local planner and trajectory tracker for quadruped robots. It reproduces the
+core SCAN-Planner pipeline without depending on retired planning stacks or CMU
+planning modules.
 
-> Can a grid engine, a trend strategy layer, and a risk supervisor share one coherent decision flow instead of fighting each other after the fact?
+Current capabilities include:
 
-Current build themes:
+- Robot-centric 3D occupancy mapping and terrain analysis
+- Whole-body collision checking for quadruped geometry
+- Ground-constrained search and B-spline trajectory optimization
+- Multi-terrain obstacle avoidance and dead-end recovery
+- ROS 2 Humble integration, trajectory tracking, and safe-stop behavior
+- Synthetic cross-floor staircase navigation and automated verification
 
-- Source-isolated grid and trend position buckets
-- Per-source realized PnL, drawdown, loss budgets, and protection locks
-- Hard-stop drawdown smoothing with RED latch behavior
-- Passivbot-style unstuck exits and Freqtrade-style strategy/protection interfaces
-- Local and CI regression tests for trading semantics
+---
+
+### Research Interests
+
+- Quadruped robot navigation and motion planning
+- 3D perception, terrain modeling, and traversability analysis
+- LiDAR SLAM and localization
+- Trajectory optimization and whole-body collision avoidance
+- Reliable ROS 2 software for real-world robotic systems
 
 ---
 
@@ -70,7 +86,3 @@ Current build themes:
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=liuli-spec&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liuli-spec&layout=compact&theme=transparent&hide_border=true" alt="Top languages">
 </p>
-
----
-
-Thanks for visiting. I am building in public, testing aggressively, and trying to make trading code more honest than its equity curve.

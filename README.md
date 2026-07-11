@@ -10,9 +10,6 @@
   <a href="https://github.com/liuli-spec">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-liuli--spec-181717?style=for-the-badge&logo=github">
   </a>
-  <a href="https://github.com/liuli-spec/scan-planner">
-    <img alt="scan-planner" src="https://img.shields.io/badge/Project-scan--planner-0A7F5A?style=for-the-badge&logo=ros&logoColor=white">
-  </a>
 </p>
 
 <p align="center">
@@ -43,30 +40,6 @@
   <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-22.04-E95420?style=flat-square&logo=ubuntu&logoColor=white">
 </p>
-
----
-
-### Featured Project
-
-<p align="center">
-  <a href="https://github.com/liuli-spec/scan-planner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=liuli-spec&repo=scan-planner&theme=transparent&hide_border=true" alt="scan-planner repository card">
-  </a>
-</p>
-
-[`scan-planner`](https://github.com/liuli-spec/scan-planner) is an independent
-3D local planner and trajectory tracker for quadruped robots. It reproduces the
-core SCAN-Planner pipeline without depending on retired planning stacks or CMU
-planning modules.
-
-Current capabilities include:
-
-- Robot-centric 3D occupancy mapping and terrain analysis
-- Whole-body collision checking for quadruped geometry
-- Ground-constrained search and B-spline trajectory optimization
-- Multi-terrain obstacle avoidance and dead-end recovery
-- ROS 2 Humble integration, trajectory tracking, and safe-stop behavior
-- Synthetic cross-floor staircase navigation and automated verification
 
 ---
 
